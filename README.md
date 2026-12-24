@@ -23,7 +23,7 @@ Windows 10 (1803 أو أحدث) أو Windows 11.
 ماتديش الكود ولا توافق على طلب من حد ماتعرفوش.
 
 ## الإزالة
-من Settings ← Apps، أو من قايمة Start «إزالة MEDO REMOTE».
+من Settings ← Apps، أو من قايمة Start «إزالة MEDO REMOTE» او شغل Uninstall.xex من الفولدر الاساسي.
 
 ## الحقوق
 © 2026 Mohammad Salem (MEDO) — جميع الحقوق محفوظة. التفاصيل في [LICENSE.txt](LICENSE.txt).
