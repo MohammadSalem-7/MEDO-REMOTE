@@ -1,0 +1,21 @@
+MEDO REMOTE
+Copyright (c) 2026 Mohammad Salem (MEDO). All rights reserved.
+جميع الحقوق محفوظة.
+
+You may download and install this program and use it, free of charge, on computers you own
+or have permission to control. Without written permission from the author you may not sell it,
+redistribute modified copies, or remove the author's name and rights notices.
+
+Using it to access a computer without the owner's knowledge and consent is forbidden.
+
+The program is provided "as is", without warranty of any kind. To the extent the law allows,
+the author is not liable for any damage arising from its use.
+
+يحق لك تحميل البرنامج واستخدامه مجاناً على أجهزة تملكها أو معك إذن بالتحكم فيها.
+ممنوع بيعه أو توزيع نسخ معدّلة منه أو إزالة اسم المطوّر والحقوق من غير إذن مكتوب.
+ممنوع استخدامه للدخول على جهاز من غير علم صاحبه وموافقته.
+البرنامج مقدّم «كما هو» من غير أي ضمان.
+
+Third-party components:
+- Cairo and Lalezar fonts, SIL Open Font License 1.1 (license texts are installed with the program).
+- Installer built with NSIS (zlib/libpng license).
